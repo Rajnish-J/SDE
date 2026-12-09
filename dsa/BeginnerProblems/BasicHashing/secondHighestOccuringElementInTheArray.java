@@ -1,4 +1,4 @@
-package dsa.BeginnerProblems.BasicHashing;
+package dsa.beginnerProblems.BasicHashing;
 
 import java.util.HashMap;
 import java.util.Map;
