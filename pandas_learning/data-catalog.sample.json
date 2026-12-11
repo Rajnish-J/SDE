@@ -1,0 +1,30 @@
+{
+  "datasets": {
+    "customers": {
+      "fields": [
+        {
+          "name": "customer_id",
+          "type": "string"
+        },
+        {
+          "name": "joined_at",
+          "type": "date"
+        }
+      ],
+      "active": true
+    },
+    "orders": {
+      "fields": [
+        {
+          "name": "order_id",
+          "type": "string"
+        },
+        {
+          "name": "total",
+          "type": "number"
+        }
+      ],
+      "active": false
+    }
+  }
+}
